@@ -14,4 +14,4 @@ I recruit researchers and engineers for AI companies, and I build the AI system 
 
 The code is private. Happy to walk through it on a call.
 
-[LinkedIn](https://www.linkedin.com/in/jake-webb-talentcaddy) · [talentcaddy.ai](https://talentcaddy.ai)
+[LinkedIn](https://www.linkedin.com/in/jake-webb-talentcaddy) · [jcbwebb.com](https://jcbwebb.com) · [talentcaddy.ai](https://talentcaddy.ai)
